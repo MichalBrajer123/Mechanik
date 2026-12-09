@@ -2,7 +2,7 @@
 
 Symulator warsztatu samochodowego prowadzony dźwiękiem, dla osób niewidomych i słabowidzących. Gra na Windows, mówi przez NVDA albo głosem Windows, ma dźwięk przestrzenny i nawigację słuchem.
 
-*An audio game for blind and visually impaired players: run a small car repair workshop by ear. Windows, NVDA. **Available in Polish and English** – choose the language with the arrow keys when the game starts.*
+*An audio game for blind and visually impaired players: run a small car repair workshop by ear. Windows, NVDA. **Available in Polish and English** – choose the language with the arrow keys when the game starts. Full list of keys in English: [KEYS.md](KEYS.md).*
 
 ## Pobierz
 

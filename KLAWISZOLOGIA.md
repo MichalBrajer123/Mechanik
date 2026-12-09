@@ -50,7 +50,7 @@ ma swój dźwięk. Strzałki zawsze służą do chodzenia, chyba że coś trzyma
 
 Wieczorem płynie zegar (Z podaje godzinę), każda czynność zabiera czas. O formie następnego dnia decyduje sen do budzika i wieczór: po zarwanej nocy naprawy i testy trwają dłużej (do 20 procent), wypoczęty i z planem pracujesz do 10 procent szybciej. Kto od razu idzie spać, nic nie traci.
 
-## Kolejne etapy (do zrobienia po zatwierdzeniu)
+## Warsztat: recepcja, plac, diagnoza, naprawa, magazyn i firma
 
 - Recepcja: Enter rozmowa z klientem; w rozmowie D dopytaj o kolejną rzecz, S zaproponuj termin (strzałki w lewo i w prawo zmieniają termin), Enter przyjmij auto, N odmów, W wydaj auto.
 - W rozmowie przy ladzie R: porozmawiaj chwilę o czymś innym (poprawia humor, ale klient w biegu tego nie lubi). Gdy przy ladzie stoi gość z ulicy, Enter zaczyna rozmowę z nim, a jego sprawy mają własne litery.
