@@ -1,4 +1,4 @@
-THIRD PARTY AUDIO CREDITS
+﻿THIRD PARTY AUDIO CREDITS
 =========================
 
 Footstep source used for Mechanik Remake movement:
@@ -102,6 +102,23 @@ Każdy plik to przycięty, wyrównany głośnościowo fragment nagrania (skrypt 
 - drive_indicator.wav: https://freesound.org/s/446322/ autor MPierluissi, CC0.
 - drive_chime.wav: https://freesound.org/s/218315/ autor SpliceSound, CC0.
 - drive_grind.wav: https://freesound.org/s/686118/ autor PattyWatty, CC0.
+- drive_gear_up_1..4.wav: https://freesound.org/s/697836/ autor conicity, CC0 (zmiany biegów w górę, wycięte z nagrania).
+- drive_gear_down_1..4.wav: https://freesound.org/s/697837/ autor conicity, CC0 (zmiany biegów w dół, wycięte z nagrania).
+- drive_clutch.wav: https://freesound.org/s/123016/ autor j1987, CC0.
+- engine_m_skoda_octavia.wav: https://freesound.org/s/827862/ autor Mihacappy, CC0 (silnik modelu skoda octavia).
+- engine_m_fiat_punto.wav: https://freesound.org/s/425158/ autor sound_catcher99, CC0 (silnik modelu fiat punto).
+- engine_m_citroen_c4.wav: https://freesound.org/s/767517/ autor lattes3, CC0 (silnik modelu citroen c4).
+- engine_m_honda_civic.wav: https://freesound.org/s/424738/ autor Joaofmms, CC0 (silnik modelu honda civic).
+- engine_m_suzuki_swift.wav: https://freesound.org/s/120388/ autor spenc3r, CC0 (silnik modelu suzuki swift).
+- engine_m_audi_a4.wav: https://freesound.org/s/824652/ autor bassimat, CC0 (silnik modelu audi a4).
+- engine_m_volkswagen_touran.wav: https://freesound.org/s/583201/ autor tom_a73, CC0 (silnik modelu volkswagen touran).
+- engine_m_volkswagen_caddy.wav: https://freesound.org/s/679693/ autor grauxonen, CC0 (silnik modelu volkswagen caddy).
+- engine_m_volkswagen_polo.wav: https://freesound.org/s/584878/ autor rodrigocswm, CC0 (silnik modelu volkswagen polo).
+- engine_m_bmw_serii_3.wav: https://freesound.org/s/401552/ autor GiocoSound, CC0 (silnik modelu bmw serii 3).
+- engine_m_renault_megane.wav: https://freesound.org/s/545829/ autor erwil, CC0 (silnik modelu renault megane).
+- engine_m_mercedes_klasy_c.wav: https://freesound.org/s/210859/ autor monotraum, CC0 (silnik modelu mercedes klasy c).
+- engine_m_opel_astra.wav: https://freesound.org/s/144052/ autor csengeri, CC0 (silnik modelu opel astra).
+- engine_m_opel_corsa.wav: https://freesound.org/s/548199/ autor GiovanniProvenzale, CC0 (silnik modelu opel corsa).
 - drive_horn.wav: https://freesound.org/s/371853/ autor Iamgiorgio, CC0.
 - drive_stall.wav: https://freesound.org/s/505820/ autor jedg, CC0.
 - drive_rumble.wav: https://freesound.org/s/62652/ autor bsumusictech, CC0.
@@ -163,6 +180,22 @@ Każdy plik to przycięty, wyrównany głośnościowo fragment nagrania (skrypt 
 - tool_scanner.wav: https://freesound.org/s/202530/ autor kalisemorrison, CC0.
 - tool_scrape.wav: https://freesound.org/s/422437/ autor BehanSean, CC0.
 - turn_body.wav: https://freesound.org/s/494797/ autor brandondelehoy, CC0.
+- drive_brake_loop.wav: https://freesound.org/s/784172/ autor loganzsound, CC0.
+- drive_exhaust_leak.wav: https://freesound.org/s/456426/ autor ----Will----, CC0.
+- drive_steam.wav: https://freesound.org/s/479297/ autor craigsmith, CC0.
+- drive_belt_squeal.wav: https://freesound.org/s/608747/ autor Star142857, CC0.
+- engine_benzyna.wav: https://freesound.org/s/815853/ autor Mihacappy, CC0.
+- engine_mala.wav: https://freesound.org/s/616598/ autor TRP, CC0.
+- engine_diesel.wav: https://freesound.org/s/507014/ autor bojan_t95, CC0.
+- engine_dostawczy.wav: https://freesound.org/s/637517/ autor kyles, CC0.
+- truck_arrive.wav: https://freesound.org/s/530408/ autor khcm1157, CC0.
+- truck_reverse.wav: https://freesound.org/s/449081/ autor Bon_Vivant_Pictures, CC0.
+- truck_door.wav: https://freesound.org/s/361823/ autor Jofae, CC0.
+- truck_unload.wav: https://freesound.org/s/411678/ autor deoking, CC0.
+- shop_sale.wav: https://freesound.org/s/202531/ autor kalisemorrison, CC0.
+- car_wash.wav: https://freesound.org/s/833470/ autor marlonnnnnn, CC0.
+- lift_raise.wav: https://freesound.org/s/835133/ autor Autobot8299, CC0.
+- equipment_fail.wav: https://freesound.org/s/871231/ autor qubodup, CC0.
 
 Dawne generatory (Tools\ZnacznikiStanowisk, Tools\DzwiekiJazdy, Tools\DzwiekiPomieszczen) zostały zastąpione tymi nagraniami.
 
@@ -193,3 +226,32 @@ CC0: https://creativecommons.org/publicdomain/zero/1.0/
 Inne składniki (nie dźwięki):
 - nvdaControllerClient.dll: NVDA Controller Client, (c) NV Access Limited, licencja GNU LGPL 2.1.
   https://github.com/nvaccess/nvda – biblioteka pozwala grze mówić bezpośrednio przez czytnik ekranu NVDA.
+
+Dzwonki telefonu do wyboru w ustawieniach (2026-11-27), fragmenty nagrań z Freesound, CC0:
+- phone_ring_polski.wav: https://freesound.org/s/245445/ autor blukotek, CC0.
+- phone_ring_tarczowy.wav: https://freesound.org/s/274289/ autor AberNStein, CC0.
+- phone_ring_biurowy.wav: https://freesound.org/s/450042/ autor kyles, CC0.
+- phone_ring_bezprzewodowy.wav: https://freesound.org/s/637748/ autor kyles, CC0.
+- phone_ring_elektroniczny.wav: https://freesound.org/s/369846/ autor SpliceSound, CC0.
+- phone_ring_cyfrowy.wav: https://freesound.org/s/828203/ autor IENBA, CC0.
+- phone_ring_niemiecki.wav: https://freesound.org/s/332073/ autor meisterleise, CC0.
+- phone_ring_brytyjski.wav: https://freesound.org/s/190953/ autor Mark_Ward, CC0.
+
+Komórka: dzwonki i wibracja (2026-11-27), fragmenty nagrań z Freesound, CC0:
+- mobile_vibrate.wav: https://freesound.org/s/369839/ autor SpliceSound, CC0.
+- mobile_vibrate_pocket.wav: https://freesound.org/s/369842/ autor SpliceSound, CC0.
+- mobile_ring_ksylofon.wav: https://freesound.org/s/517368/ autor TILIADESIGN, CC0.
+- mobile_ring_wibrafon.wav: https://freesound.org/s/753345/ autor xkeril, CC0.
+- mobile_ring_prosty.wav: https://freesound.org/s/595932/ autor snzl, CC0.
+- mobile_ring_melodia.wav: https://freesound.org/s/178884/ autor BeatProduction, CC0.
+- mobile_ring_pikanie.wav: https://freesound.org/s/76928/ autor iggy1345, CC0.
+
+Wieczór w mieszkaniu (2026-11-28), fragmenty nagrań z Freesound, CC0:
+- home_shower.wav: https://freesound.org/s/235624/ autor vmgraw, CC0.
+- home_fry.wav: https://freesound.org/s/353124/ autor BenjaminNelan, CC0.
+- home_dishes.wav: https://freesound.org/s/32908/ autor ToddBradley, CC0.
+- home_write.wav: https://freesound.org/s/234016/ autor rivernile7, CC0.
+- home_tv.wav: https://freesound.org/s/474395/ autor jasminesound, CC0.
+- home_armchair.wav: https://freesound.org/s/402146/ autor Mickael_Leroi, CC0.
+- door_knock.wav: https://freesound.org/s/193873/ autor Ligidium, CC0.
+- engine_elektryczny.wav: https://freesound.org/s/790750/ autor MaciekKubera, CC0 (jazda Volkswagenem ID.3, wnętrze).
